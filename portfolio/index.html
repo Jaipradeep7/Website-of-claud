@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alex Chen — Python Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css"/>
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">AC<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="static/resume.pdf" class="nav-cta" download>Resume ↓</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <canvas id="particle-canvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Python Developer &amp; Data Engineer</p>
+      <h1 class="hero-title">
+        Building intelligent<br/>
+        <em>systems</em> that scale.
+      </h1>
+      <p class="hero-sub">I craft backend systems, automate workflows, and turn raw data into meaningful products. 5+ years building with Python.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View my work</a>
+        <a href="#contact" class="btn-outline">Let's talk</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5yr</span><span class="stat-label">Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">12</span><span class="stat-label">Open Source</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label">01 — About</div>
+          <h2 class="section-title">Code is my<br/><em>craft.</em></h2>
+          <p>I'm Alex Chen, a Python developer based in San Francisco. I specialise in building high-performance APIs, data pipelines, and machine learning systems that power products at scale.</p>
+          <p>When I'm not writing Python, I'm contributing to open-source, speaking at local meetups, or experimenting with new ML architectures.</p>
+          <div class="about-badges">
+            <span class="badge">🐍 Python</span>
+            <span class="badge">☁️ AWS</span>
+            <span class="badge">🤖 ML/AI</span>
+            <span class="badge">⚡ FastAPI</span>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="about-card">
+            <div class="about-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-inner">AC</div>
+            </div>
+            <div class="about-timeline">
+              <div class="tl-item">
+                <span class="tl-year">2024</span>
+                <div>
+                  <p class="tl-role">Senior Python Engineer</p>
+                  <p class="tl-co">Stripe</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2022</span>
+                <div>
+                  <p class="tl-role">Backend Engineer</p>
+                  <p class="tl-co">Airbnb</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2020</span>
+                <div>
+                  <p class="tl-role">Software Engineer</p>
+                  <p class="tl-co">Early-stage startup</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2019</span>
+                <div>
+                  <p class="tl-role">CS — Machine Learning</p>
+                  <p class="tl-co">Stanford University</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-label">02 — Projects</div>
+      <h2 class="section-title">Selected<br/><em>work.</em></h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card project-featured">
+          <div class="project-tag">Featured</div>
+          <h3 class="project-title">DataFlow Pipeline</h3>
+          <p class="project-desc">A distributed ETL pipeline processing 10M+ records/day using Apache Kafka, Python, and PostgreSQL. Features auto-scaling, dead-letter queues, and real-time monitoring.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Kafka</span><span>PostgreSQL</span><span>Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub ↗</a>
+            <a href="#" class="proj-link">Live Demo ↗</a>
+          </div>
+          <div class="project-metric">
+            <span class="metric-num">10M+</span>
+            <span class="metric-label">records/day</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3 class="project-title">MLServe</h3>
+          <p class="project-desc">Open-source ML model serving framework with FastAPI, async inference, and automatic batching. 800+ GitHub stars.</p>
+          <div class="project-tech">
+            <span>FastAPI</span><span>PyTorch</span><span>Redis</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3 class="project-title">AutoScrape</h3>
+          <p class="project-desc">Intelligent web scraping library with built-in rate limiting, proxy rotation, and JS rendering via Playwright.</p>
+          <div class="project-tech">
+            <span>Playwright</span><span>AsyncIO</span><span>MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3 class="project-title">PriceWatch</h3>
+          <p class="project-desc">Price tracking SaaS with real-time alerts, browser extension, and REST API. 2,000 active users.</p>
+          <div class="project-tech">
+            <span>Django</span><span>Celery</span><span>React</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3 class="project-title">LLM Gateway</h3>
+          <p class="project-desc">Unified API gateway for multiple LLM providers with cost tracking, fallback logic, and prompt caching.</p>
+          <div class="project-tech">
+            <span>Python</span><span>OpenAI</span><span>Anthropic</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">03 — Skills</div>
+      <h2 class="section-title">Tech<br/><em>stack.</em></h2>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4 class="skill-cat-title">Languages</h4>
+          <div class="skill-bars">
+            <div class="skill-bar"><span class="skill-name">Python</span><div class="bar"><div class="bar-fill" style="--w:96%"></div></div><span class="skill-pct">96%</span></div>
+            <div class="skill-bar"><span class="skill-name">SQL</span><div class="bar"><div class="bar-fill" style="--w:88%"></div></div><span class="skill-pct">88%</span></div>
+            <div class="skill-bar"><span class="skill-name">TypeScript</span><div class="bar"><div class="bar-fill" style="--w:72%"></div></div><span class="skill-pct">72%</span></div>
+            <div class="skill-bar"><span class="skill-name">Rust</span><div class="bar"><div class="bar-fill" style="--w:45%"></div></div><span class="skill-pct">45%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4 class="skill-cat-title">Frameworks</h4>
+          <div class="skill-pills">
+            <span class="pill">FastAPI</span>
+            <span class="pill">Django</span>
+            <span class="pill">Flask</span>
+            <span class="pill">SQLAlchemy</span>
+            <span class="pill">Celery</span>
+            <span class="pill">Pydantic</span>
+            <span class="pill">Pytest</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">NumPy</span>
+            <span class="pill">PyTorch</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4 class="skill-cat-title">Infrastructure</h4>
+          <div class="skill-pills">
+            <span class="pill">AWS</span>
+            <span class="pill">GCP</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Kubernetes</span>
+            <span class="pill">Terraform</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Redis</span>
+            <span class="pill">Kafka</span>
+            <span class="pill">Elasticsearch</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4 class="skill-cat-title">Currently learning</h4>
+          <div class="skill-pills learning">
+            <span class="pill pill-learn">Rust</span>
+            <span class="pill pill-learn">WebAssembly</span>
+            <span class="pill pill-learn">Graph Neural Nets</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="section-label">04 — Contact</div>
+        <h2 class="section-title">Let's build<br/><em>something.</em></h2>
+        <p class="contact-sub">Open to senior engineering roles, consulting, and interesting open-source collaborations.</p>
+        <div class="contact-links">
+          <a href="mailto:alex@example.com" class="contact-link">
+            <span class="cl-icon">✉</span>
+            alex@example.com
+          </a>
+          <a href="https://github.com" class="contact-link" target="_blank">
+            <span class="cl-icon">⌥</span>
+            github.com/alexchen
+          </a>
+          <a href="https://linkedin.com" class="contact-link" target="_blank">
+            <span class="cl-icon">in</span>
+            linkedin.com/in/alexchen
+          </a>
+        </div>
+        <div class="contact-availability">
+          <span class="avail-dot"></span>
+          Available for new projects — May 2026
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span>© 2026 Alex Chen</span>
+        <span class="footer-built">Built with pure HTML + CSS + JS</span>
+        <span>San Francisco, CA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="static/js/main.js"></script>
+</body>
+</html>
